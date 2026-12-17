@@ -29,14 +29,7 @@ Then open the address it prints (usually http://localhost:5173).
 | Cinematic orbit | C |
 | Hide the interface | H |
 
-The ☰ menu has **Demo city** (a finished city to film), **Start a new city**, **Reel frame 9:16** and sound.
-
-## Recording for the reel
-
-- Open `http://localhost:5173/?reel` to get a 9:16 frame in the middle of the window, then screen-record just that area.
-- Press H to hide the interface for clean B-roll, and C for a slow orbit.
-- Useful URL options: `?demo` loads the finished city, `?fresh` starts empty, `?t=19` sets the hour, `?pause` freezes time, `?nosnow` starts without snow.
-- Good shots: dusk (`?t=18.8`) on Charminar, Tank Bund with the boats, and pressing B on camera to make it snow.
+The ☰ menu has **Demo city** (a finished city to explore), **Start a new city**, a 9:16 frame and sound.
 
 ## Code
 
